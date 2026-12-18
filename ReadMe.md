@@ -1,6 +1,6 @@
 # DynamicsEx Release Candidate
 <div style="text-align: right;">
-ver:RC_0.1.0
+ver:RC1.0.0
 ©なーくるる
 </div>
 
