@@ -1,0 +1,55 @@
+<Config xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" ShowDebugLabel="true">
+	<General>
+		<assist-text Index="1"/>
+		<SnowBrake-Key KeyCode = "L"/>
+	</General>
+	<Tunnel>
+		<Model Index="0"/>
+		<Cdf Index="0.0075"/>
+		<Cdp Index="0.12"/>
+	</Tunnel>
+	<Sand>
+		<Equipment>true</Equipment>
+		<Dry Index = "0.1"/>
+		<Wet Index = "0.05"/>
+		<Rain Index = "0.05"/>
+		<Oil Index = "0.15"/>
+		<Snow Index = "0.15"/>
+	</Sand>
+
+	<Fallen>
+		<Dry Index = "0.135"/>
+		<Wet Index = "0.055"/>
+		<Rain Index = "0.01"/>
+	</Fallen>
+
+	<SnowBrake>
+		<Equipment>true</Equipment>
+		<Pressure Index= "50"/>
+	</SnowBrake>
+
+	<ShoeFriction>
+		<Sun_a Index ="0.582"/>
+		<Sun_b Index ="0.01"/>
+		<Sun_c Index ="0.05"/>
+
+		<Wet_a Index ="0.4756"/>
+		<Wet_b Index ="0.01"/>
+		<Wet_c Index ="0.05"/>
+
+		<Snow_a Index ="0.34901"/>
+		<Snow_b Index ="0.01"/>
+		<Snow_c Index ="0.05"/>
+
+
+	</ShoeFriction>
+
+	<Shinkansen>
+		<Type>false</Type>
+		<A Index = "12.6"/>
+		<D Index = "3.54"/>
+		<Ramuda Index = "0.017"/>
+		<C Index = "0.20"/>
+	</Shinkansen>
+
+</Config>
