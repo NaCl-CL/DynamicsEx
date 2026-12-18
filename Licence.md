@@ -7,7 +7,7 @@ Version 1.0.0
 
 RC版は正式リリースに先立つ評価・試験を目的として公開されるものであり、正式リリース版とは異なる利用条件が適用されます。
 
-なお、正式リリース時には、同封している[Ref_Release_License.md](docs/Ref_Release_License.md)の適用を予定しています。
+なお、正式リリース時には、同封している[Ref_Release_License.md](Docs/Ref_Release_License.md)の適用を予定しています。
 
 本ライセンスにおいて、本プラグインの作者なーくるるを以下「作者」とします。
 
