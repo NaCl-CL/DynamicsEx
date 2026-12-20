@@ -19,7 +19,7 @@ ver:RC0.5.0
 
 ## ライセンス
 
-[DynamicsEx_RC_License](License.md)を適用します。
+[DynamicsEx_RC_License](Licence.md)を適用します。
 
 ※RC版の車両組み込みの配布はご連絡ください。
 
