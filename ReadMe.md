@@ -1,6 +1,6 @@
 # DynamicsEx Release Candidate
 <div style="text-align: right;">
-ver:RC1.0.0
+ver:RC0.5.0
 ©なーくるる
 </div>
 
@@ -33,7 +33,7 @@ ver:RC1.0.0
 
 | 日付         | バージョン | 内容  |
 | ---------- | ----- | --- |
-| 2026/12/18 | RC.1.0.0    | 公開 |
+| 2026/12/18 | RC.0.5.0    | 公開 |
 
 
 
